@@ -1,0 +1,36 @@
+name: splash
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+#----------- Package Dependencies ----------------#
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons & UI
+  cupertino_icons: ^1.0.8
+  iconsax: ^0.0.8
+
+  # Utility Packages
+  http: ^1.5.0
+  intl: ^0.20.2
+  logger: ^2.6.1
+  url_launcher: ^6.3.2
+  flutter_native_splash: ^2.4.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logos/blanc Logo.png
+    - assets/logos/noir Logo.png

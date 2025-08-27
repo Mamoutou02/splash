@@ -1,0 +1,11 @@
+flutter_native_splash:
+  color: "#ffffff"
+  color_dark: "#272727"
+  image: assets/logos/blanc Logo.png
+  image_dark: assets/logos/noir Logo.png
+  android_12: 
+    image: assets/logos/blanc Logo.png
+    image_dark: assets/logos/noir Logo.png
+    color: "#ffffff"              # <-- corrige ici
+    color_dark: "#272727"         # <-- corrige ici
+  web: false
