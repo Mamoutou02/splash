@@ -22,6 +22,7 @@ dependencies:
   logger: ^2.6.1
   url_launcher: ^6.3.2
   flutter_native_splash: ^2.4.6
+  smooth_page_indicator: ^1.2.1
 
 dev_dependencies:
   flutter_test:
@@ -34,3 +35,5 @@ flutter:
   assets:
     - assets/logos/blanc Logo.png
     - assets/logos/noir Logo.png
+    - assets/on_boarding_images/
+
